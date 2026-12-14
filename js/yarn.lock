@@ -1433,8 +1433,8 @@ lodash.uniq@^4.5.0:
 
 lodash@^4.17.20, lodash@^4.17.21:
   version "4.17.21"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
-  integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+  resolved "https://patch.socket.dev/patch/npm/lodash/4.17.21/5285b791-3ba7-4751-a381-a9caf830c8a5/dbf4fa62-11db-41aa-aaea-d3eb8d39ff21/lodash-4.17.21.tgz#7275bc776d32e2c117c575c7224f32a10f869af8"
+  integrity sha512-0yfTp2poYERDM2QaWJspXJ4Kh8HTmQFCPAsV+meZUxLi6AmAlGfQEqiPCrN+CMKwFfCcrPO3YH6GYeNdaTLXuw==
 
 loose-envify@^1.0.0, loose-envify@^1.1.0, loose-envify@^1.4.0:
   version "1.4.0"
